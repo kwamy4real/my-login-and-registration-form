@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Auth — Login & Registration</title>
+    <link rel="stylesheet" href="3style.css">
+</head>
+
+<body>
+    <main class="auth-page">
+        <picture class="bg-illustration" aria-hidden="true">
+            <!-- decorative gradient dots generated with CSS; picture kept for semantics -->
+        </picture>
+
+        <section class="auth-card" aria-labelledby="auth-title">
+            <h1 id="auth-title" class="sr-only">Authentication</h1>
+
+            <div class="brand">
+                <div class="logo" aria-hidden="true">AT</div>
+                <div class="brand-text">
+                    <span class="brand-name">Astute Travels</span>
+                    <!-- <small class="brand-sub">Flat UI Auth</small> -->
+                </div>
+            </div>
+
+            <!-- CSS-only toggle: checkbox controls which panel is visible -->
+            <input type="checkbox" id="toggle" class="toggle" aria-hidden="true">
+            <div class="panels flat">
+                <div class="panel login-panel">
+                    <h2 class="panel-title">Welcome Back</h2>
+                    <p class="panel-sub">Sign in to continue to your account</p>
+                    <form class="form" action="#" method="post" novalidate>
+                        <label class="field">
+                            <span class="label-text">Email</span>
+                            <input type="email" name="email" placeholder="you@domain.com" required>
+                        </label>
+
+                        <label class="field">
+                            <span class="label-text">Password</span>
+                            <input type="password" name="password" placeholder="Minimum 8 characters" minlength="8"
+                                required>
+                        </label>
+
+                        <div class="actions">
+                            <button class="btn primary" type="submit">Sign In</button>
+                            <label for="toggle" class="btn ghost switch">Create account</label>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="panel register-panel">
+                    <h2 class="panel-title">Create Account</h2>
+                    <p class="panel-sub">Start your free trial — no credit card required</p>
+                    <form class="form" action="#" method="post" novalidate>
+                        <label class="field">
+                            <span class="label-text">Full Name</span>
+                            <input type="text" name="name" placeholder="Your full name" required>
+                        </label>
+
+                        <label class="field">
+                            <span class="label-text">Email</span>
+                            <input type="email" name="email" placeholder="you@domain.com" required>
+                        </label>
+
+                        <label class="field">
+                            <span class="label-text">Password</span>
+                            <input type="password" name="password" placeholder="Choose a secure password" minlength="8"
+                                required>
+                        </label>
+
+                        <div class="actions">
+                            <button class="btn primary" type="submit">Create Account</button>
+                            <label for="toggle" class="btn ghost switch">Have an account? Sign in</label>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <footer class="auth-footer">
+                <small>By continuing you agree to our <a href="#">Terms</a> and <a href="#">Privacy</a>.</small>
+            </footer>
+        </section>
+    </main>
+</body>
+
+</html>
